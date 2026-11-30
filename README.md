@@ -19,7 +19,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Orders and support
 
-The order form opens a prefilled WhatsApp message with the selected package and contact and delivery details. The customer reviews the message and chooses whether to send it. An order is not submitted or confirmed until the customer sends the message and the Clevira team confirms it. The website does not take payment or store order details. Set `NEXT_PUBLIC_WHATSAPP_NUMBER` to the support number in international format; the provided default is the Clevira contact number.
+The order form opens a prefilled WhatsApp message with the selected package and contact and delivery details. The customer reviews the message and chooses whether to send it. An order is not submitted or confirmed until the customer sends the message and the Clevira team confirms it. The website does not take payment or store order details. Set `NEXT_PUBLIC_WHATSAPP_NUMBER` to the support number in international format; there is no code fallback number.
 
 Never put private credentials in `NEXT_PUBLIC_*` variables. Optional consent-based analytics require a configured `ACTIVITY_WEBHOOK_URL` and `ACTIVITY_WEBHOOK_SECRET`.
 

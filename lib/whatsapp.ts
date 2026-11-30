@@ -8,6 +8,6 @@ export function createWhatsappHref(message: string): string {
 
 export function getWhatsappNumber(): string {
   const configuredNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "");
-  const number = configuredNumber || "2349040282698";
-  return number.startsWith("0") ? `234${number.slice(1)}` : number;
+  if (!configuredNumber) return "";
+  return configuredNumber.startsWith("0") ? `234${configuredNumber.slice(1)}` : configuredNumber;
 }
