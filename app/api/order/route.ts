@@ -79,7 +79,8 @@ export async function POST(request: Request) {
     });
 
     if (!emailResponse.ok) {
-      console.error(`Order email provider returned HTTP ${emailResponse.status}.`);
+      const providerMessage = await emailResponse.text();
+      console.error(`Order email provider returned HTTP ${emailResponse.status}: ${providerMessage.slice(0, 1000)}`);
       return NextResponse.json({ emailSent: false, error: "Order email could not be sent." }, { status: 502 });
     }
   } catch (error) {
